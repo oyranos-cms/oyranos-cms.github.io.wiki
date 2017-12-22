@@ -1,0 +1,5 @@
+OpenICC is a email list at [http://freedesktop.org/wiki/OpenIcc]. Its purpose is to create a place for discussions about ICC colour management among developers and colour experts to create a common colour management system for open source applications.
+
+OpenICC email list and archive: [http://lists.freedesktop.org/mailman/listinfo/openicc]
+
+IRC channel #openicc at [http://www.freenode.org]
