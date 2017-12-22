@@ -2,28 +2,28 @@ This side is meant to collect the various application demands for an colour mana
 
 == Open Source ==
 
-*[[Cairo]] â€” a cross platform 2D graphics library with support for multiple output devices
-*[[CinePaint]] â€” motion pictures retouching and 16-bit photo editing application
+*[[Cairo]] a cross platform 2D graphics library with support for multiple output devices
+*[[CinePaint]] motion pictures retouching and 16-bit photo editing application
 *[http://wiki.openusability.org/wiki/printing/index.php/Photo_printers_parameter_specifications#Color_Management_and_the_CPD '''C'''ommon'''P'''rint'''D'''ialog] cross toolkit printing dialog for Linux
-*[http://cups.org CUPS] â€” printing software.
-*[http://geeqie.sf.net Geeqie] â€” a lightweight Gtk+ based image viewer
-*[[digiKam]] â€” an advanced digital photo management application
-*[[Ghostscript]] â€” an interpreter for the PostScript language and for PDF
-*[[GIMP]] â€” popular photo retouching application
-*[[Gnome]] â€” a desktop environment and development platform for unix systems
-*[http://www.graphicsmagick.org/ GraphicsMagick] â€” swiss army knife of image processing
-*[http://gutenprint.org Gutenprint] â€” a set of very high quality drivers for printers, with particular emphasis on inkjets.
-*[http://www.imagemagick.net ImageMagick] â€” image editing collection.
-*[[Inkscape]] â€” a vector graphics editor.
-*[[KDE]] â€” the K Desktop Environment based on Qt for unix systems
-*[[Krita]] â€” a high level raster images manipulation application of the KOffice suite.
-*[[Mozilla]] â€” a web browser.
-*[[PhotoPrint]] â€” is designed to assist in the process of printing digital photographs.
-*[http://rawstudio.org Rawstudio] â€” RAW images processing application
-*[[Scribus]] â€” an open source page layout application.
-*[http://sk1.sourceforge.net sK1] â€” vector graphics application, evolved from Skencil
-*[http://ufraw.sourceforge.net UFRaw] â€” RAW images processing application
-*[http://www.vips.ecs.soton.ac.uk/index.php?title=VIPS VIPS] â€” a free image processing system.
+*[http://cups.org CUPS] printing software.
+*[http://geeqie.sf.net Geeqie] a lightweight Gtk+ based image viewer
+*[[digiKam]] an advanced digital photo management application
+*[[Ghostscript]] an interpreter for the PostScript language and for PDF
+*[[GIMP]] popular photo retouching application
+*[[Gnome]] a desktop environment and development platform for unix systems
+*[http://www.graphicsmagick.org/ GraphicsMagick] swiss army knife of image processing
+*[http://gutenprint.org Gutenprint] a set of very high quality drivers for printers, with particular emphasis on inkjets.
+*[http://www.imagemagick.net ImageMagick] image editing collection.
+*[[Inkscape]] a vector graphics editor.
+*[[KDE]] the K Desktop Environment based on Qt for unix systems
+*[[Krita]] a high level raster images manipulation application of the KOffice suite.
+*[[Mozilla]] a web browser.
+*[[PhotoPrint]] is designed to assist in the process of printing digital photographs.
+*[http://rawstudio.org Rawstudio] RAW images processing application
+*[[Scribus]] an open source page layout application.
+*[http://sk1.sourceforge.net sK1] vector graphics application, evolved from Skencil
+*[http://ufraw.sourceforge.net UFRaw] RAW images processing application
+*[http://www.vips.ecs.soton.ac.uk/index.php?title=VIPS VIPS] a free image processing system.
 
 == Proprietary ==
 
