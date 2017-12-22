@@ -6,7 +6,7 @@ He is working again on it during is [http://freedesktop.org/wiki/OpenIcc/GoogleS
 
 Devices tab:
 
-http://www.oyranos.org/images/KolorManager-1.0.1_devices.png
+image::images/KolorManager-1.0.1_devices.png[]
 
 
 Info tab:
