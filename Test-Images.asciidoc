@@ -4,8 +4,8 @@ The blow images should look the same.
 
 FakedRGB:
 
-image::http://www.oyranos.org/temp/colourTestFakeBRG.png[image]
-http://www.oyranos.org/temp/colourTestFakeBRG.tif[Tiff version]
+image::images/colourTestFakeBRG.png[image]
+link:images/colourTestFakeBRG.tif[Tiff version]
 
 sRGB:
 
@@ -16,7 +16,7 @@ link:images/colourTestsRGB.tif[Tiff version]
 
 Banding test by pippin.gimp.org:
 
-image::http://www.oyranos.org/images/16bit-gradient.png[]
+image::images/16bit-gradient.png[]
 
 == SVG ==
 
@@ -28,14 +28,14 @@ image::http://www.oyranos.org/images/ImageWithEmbeddedICC.svg[]
 
 The following PDF documents can be downloaded and printed:
 
-image::http://www.oyranos.org/images/070_OutputIntent_ISOcoated1_v1_x3.png[]
-http://www.oyranos.org/images/070_OutputIntent_ISOCoated1-v1_x3.pdf[PDF]
+image::images/070_OutputIntent_ISOcoated1_v1_x3.png[]
+link:images/070_OutputIntent_ISOCoated1-v1_x3.pdf[PDF]
 
-image::http://www.oyranos.org/images/130_Source_Profile.png[]
-http://www.oyranos.org/images/130_Source%20Profile.pdf[PDF]
+image::images/130_Source_Profile.png[]
+link:images/130_Source%20Profile.pdf[PDF]
 
-image::http://www.oyranos.org/images/131_Rendering_Intent.png[] 
-http://www.oyranos.org/images/131_Rendering%20intent.pdf[PDF]
+image::images/131_Rendering_Intent.png[] 
+link:images/131_Rendering%20intent.pdf[PDF]
 
 http://www.gwg.org/ghentoutputsuite.phtml[Original Files, Documentation and Copyright] @ GWG
 
@@ -43,9 +43,9 @@ http://www.gwg.org/ghentoutputsuite.phtml[Original Files, Documentation and Copy
 
 http://www.color.org/browsertest.xalter[Browsertest] @ www.color.org:
 
-image::http://www.color.org/images/browsertest.jpg[]
+image::images/browsertest.jpg[]
 
-image::http://www.color.org/images/browsertest_lut.jpg[]
+image::images/browsertest_lut.jpg[]
 
 === Links ===
 * http://www.color.org/version4html.xalter[V4 Browsertest] @ www.color.org
