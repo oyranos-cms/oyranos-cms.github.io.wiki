@@ -1,5 +1,3 @@
-image::images/browsertest.jpg[]
-
 CinePaint became its colour management during the work of Stefan Klein at the project. It is ICC based. As an offshot the Oyranos project was started to support interapplication conventions for colour management. This page describes CinePaints colour management.
 
 Features
