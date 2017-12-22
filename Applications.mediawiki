@@ -1,0 +1,57 @@
+This side is meant to collect the various application demands for an colour management system.â€”
+
+== Open Source ==
+
+*[[Cairo]] â€” a cross platform 2D graphics library with support for multiple output devices
+*[[CinePaint]] â€” motion pictures retouching and 16-bit photo editing application
+*[http://wiki.openusability.org/wiki/printing/index.php/Photo_printers_parameter_specifications#Color_Management_and_the_CPD '''C'''ommon'''P'''rint'''D'''ialog] cross toolkit printing dialog for Linux
+*[http://cups.org CUPS] â€” printing software.
+*[http://geeqie.sf.net Geeqie] â€” a lightweight Gtk+ based image viewer
+*[[digiKam]] â€” an advanced digital photo management application
+*[[Ghostscript]] â€” an interpreter for the PostScript language and for PDF
+*[[GIMP]] â€” popular photo retouching application
+*[[Gnome]] â€” a desktop environment and development platform for unix systems
+*[http://www.graphicsmagick.org/ GraphicsMagick] â€” swiss army knife of image processing
+*[http://gutenprint.org Gutenprint] â€” a set of very high quality drivers for printers, with particular emphasis on inkjets.
+*[http://www.imagemagick.net ImageMagick] â€” image editing collection.
+*[[Inkscape]] â€” a vector graphics editor.
+*[[KDE]] â€” the K Desktop Environment based on Qt for unix systems
+*[[Krita]] â€” a high level raster images manipulation application of the KOffice suite.
+*[[Mozilla]] â€” a web browser.
+*[[PhotoPrint]] â€” is designed to assist in the process of printing digital photographs.
+*[http://rawstudio.org Rawstudio] â€” RAW images processing application
+*[[Scribus]] â€” an open source page layout application.
+*[http://sk1.sourceforge.net sK1] â€” vector graphics application, evolved from Skencil
+*[http://ufraw.sourceforge.net UFRaw] â€” RAW images processing application
+*[http://www.vips.ecs.soton.ac.uk/index.php?title=VIPS VIPS] â€” a free image processing system.
+
+== Proprietary ==
+
+*[[Adobe Reader]] (former Adobe Acrobat Reader) PDF viewer
+*[http://www.adobe.com/products/illustrator/main.html Adobe Illustrator] vector drawing
+*[http://www.adobe.com/products/indesign/main.html Adobe InDesign] graphics layout
+*[[Adobe Photoshop]] general pixel image manipulation
+*[http://www.bibblelabs.com/ Bibble] photo raw converter
+*[http://www.corel.com/servlet/Satellite?pagename=Corel3/Products/Display&amp;pfid=1047024307335&amp;pid=1047022690654 Corel DRAW] general image manipulation
+*[http://www.dalim.com/de/technologies/linux/ DALiM] graphic arts workflow software company
+*[http://www.adobe.com/devnet/flash/quickstart/color_correction_as3/ Flash Player] interactive media player used in www pages
+*[[Pixel]] general pixel image manipulation
+*[http://www.lightcrafts.com/products/index.html Lightzone] photo raw converter
+*[http://www.quark.com/products/xpress/ QuarkXPress] graphics layout
+*[http://www.xaraxtreme.org/download/ Xara LX] general vector image manipulation
+
+== CMM's ==
+CMMs can be found here: [[ColourMatchingModuls|Colour Matching Moduls]]
+
+== CMS's ==
+In the sense of a operating system colour management system:
+
+* Apple's ColorSync
+* Microsoft's WCS (previous ICM)
+* Wine's Wrapper to build a Windows ICM compatible API
+* [[Oyranos]] a portable open source CMS
+** [[Kolor-manager]] UI for KDE
+* [http://www.freedesktop.org/software/colord/ colord] open source CMS
+** [https://projects.gnome.org/gnome-color-manager/ GNOME Color Manager] UI
+
+[[Category:Programms]]
