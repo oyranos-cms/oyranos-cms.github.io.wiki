@@ -11,12 +11,12 @@ image::images/KolorManager-1.0.1_devices.png[]
 
 Info tab:
 
-image::http://www.oyranos.org/images/KolorManager-1.0.1_info.png[]
+image::images/KolorManager-1.0.1_info.png[]
 
 
 Settings tab:
 
-image::http://www.oyranos.org/images/KolorManager-1.0.1_settings.png[]
+image::images/KolorManager-1.0.1_settings.png[]
 
 
 === Links ===
