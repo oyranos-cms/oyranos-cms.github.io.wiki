@@ -1,0 +1,87 @@
+=== Intention ===
+Oyranos, the greek word for sky, is the name of a open source Colour Management System.
+
+The goal of the Oyranos project is to make end to end colour consistency as easy as possible. Oyranos will ideally work invisible for the colour applications and devices of most users.
+
+Technically Oyranos serves as a framework for profile handling and configuring, allowing user selectable policies.
+
+It will take several assumptions into account to let applications easily communicate with each other. These include path configuration, default profile naming, administration, including lightweight rights handling and option handling.
+The Oyranos API will remain extensible and independent from toolkits and backends like Elektra or ColorSync.
+
+Oyranos is not intended to work as [[ColourMatchingModuls|CMM]] doing direct colour transformations, but in the future it may become a framework for CMMs.
+
+=== Features ===
+
+[http://www.oyranos.org/features here]
+
+=== Documentation ===
+
+* Oyranos Mainpage: http://www.oyranos.org
+* Oyranos program API inline documentation (doxygen) [http://www.oyranos.org/doc/index.html]
+* [[ICC Examin]] User Documentation
+* [[Oyranos/Use Cases|Use Cases]]
+* [[Oyranos/Configuration Dialog|Configuration Dialog]]
+* [[Oyranos/Device Profiles|Device Profiles]], currently only for monitors
+* [[Oyranos/FAQ|FAQ]] Frequently Asked Questions
+
+=== Screenshots ===
+
+http://www.oyranos.org/images/oyranos-config-fltk-0.1.5_2.png
+
+[http://sourceforge.net/project/screenshots.php?group_id=177017 here]
+
+=== Download ===
+
+The Oyranos package includes the configuration libraries, a small GUI for CMS settings, command line tools and default profiles.
+
+[[Oyranos/Download]]
+
+=== Development ===
+
+Oyranos is a open project. Contributors are welcome. Source are available through git repositories. Contributions can be made as patches or  github. For contributions the BSD license is accepted.
+
+The API is available in C. Bindings to other languages are welcome.
+
+* [[Oyranos/git|public Git repository]] with the actual code in development
+* [https://github.com/oyranos-cms/oyranos/blob/master/README.md README in git master] on github
+* [https://github.com/oyranos-cms/oyranos/issues?q=is%3Aopen+is%3Aissue+label%3A%22help+wanted%22 Tasks marked with help-wanted] on github
+* Translations are welcome - contact us through [[#Communication and Support]]
+* [[Concepts]] to gather ideas for Oyranos
+* [[Oyranos/Packaging|Packaging]] hints for a cutting edge development version
+* Bug reports and email list information can be reached over the [[#Communication and Support]] section.
+* [[Oyranos/Debugging]] hints
+* [[Oyranos/Code_Generator]]
+
+=== Communication and Support ===
+* [https://lists.sourceforge.net/lists/listinfo/oyranos-devel Developers email list] - for discussing patches, packaging issues, help the project, translation, API questions Ã¢â¬Â¦
+* [https://github.com/oyranos-cms/oyranos/issues/ Bug reporting on github] Ã¢â¬â for direct code interaction and bug reports
+* [https://sourceforge.net/p/oyranos/discussion/ Discussion and Help forums] Ã¢â¬â general user support
+
+=== References ===
+
+* [[Standards]]
+* [http://www.freedesktop.org/wiki/OpenIcc OpenICC wiki]
+* [[OpenICC]] email list
+
+* [http://lists.freedesktop.org/archives/openicc/2006q3/000748.html ICC profile licensing] [http://lists.freedesktop.org/archives/openicc/2006q3/000764.html discussion] and [[Oyranos/FAQ#Where_Can_I_find_ICC_Profiles|FAQ]]
+
+==== Information about X and CM  ====
+
+* [http://www.freedesktop.org/wiki/Specifications/icc_profiles_in_x_spec ICC Profile in X Specification] @ fd.o
+* [[Oyranos/X11 Requirements|Oyranos X11 Requirements]]
+Adding EDID atoms in the root window for additional Xinerama screens: [https://bugs.freedesktop.org/show_bug.cgi?id=3910]
+Setting EDID for Xinerama detected monitors can be done in Oyranos with the proprietary nVidia driver only with Xext calls. It would be much better to have the EDID atoms set by standard.
+
+* [[Monitor Configuration]] discussion
+* VideoCardGammaTable loader xcalib: [http://www.etg.e-technik.uni-erlangen.de/web/doe/xcalib/]
+* the VideoCardGammaTable loader in [http://WWW.argyllcms.com ArgyllCMS] is called dispwin
+* X11 checking for a present profile or EDID information Xatom call:  xprop -root | grep [EDID,ICC_PROFILE]
+
+=== Links ===
+
+* [http://en.wikipedia.org/wiki/Color_Management Color Management on Wikipedia]
+* [http://www.behrmann.name/index.php?option=com_weblinks&amp;catid=69&amp;Itemid=80 Behrmann site link collection]
+* [http://live.gnome.org/ColourManagement Colour Management in X/GNOME]
+
+
+[[Category:Oyranos]]
