@@ -9,8 +9,8 @@ http://www.oyranos.org/temp/colourTestFakeBRG.tif[Tiff version]
 
 sRGB:
 
-image::http://www.oyranos.org/temp/colourTestsRGB.png[]
-http://www.oyranos.org/temp/colourTestsRGB.tif[Tiff version]
+image::images/colourTestsRGB.png[]
+link:images/colourTestsRGB.tif[Tiff version]
 
 
 
