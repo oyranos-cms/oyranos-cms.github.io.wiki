@@ -35,12 +35,12 @@ Note the actual configuration is done in the link:Oyranos%20Configuration%20Dial
 
 CM Preferences (v0.22-1):
 
-image::images/Ss%200.22-1%20preferences.png[]
+image::images/Ss_0.22-1_preferences.png[]
 
 
 CM Preferences without Oyranos (v0.23-0):
 
-image::images/Cinepaint%20screenshot%200.23%20en.png[]
+image::images/Cinepaint_screenshot_0.23_en.png[]
 
 
 link:ICC-Examin[]'s CinéPaint plug-in showing collapsing colours of a proofed image:
@@ -48,7 +48,7 @@ link:ICC-Examin[]'s CinéPaint plug-in showing collapsing colours of a proofed i
 image::images/cinepaint_0.23-0_it8_colourvis_hardproof_de.png[]
 
 == Links ==
-*http://www.cinepaint.org - Project page
+* http://www.cinepaint.org - Project page
 * http://cinepaint.bigasterisk.com/CinePaintDocumentation[CinePaintDocumentation] - Wiki
 * http://cinepaint.bigasterisk.com/CinePaintColourManagementUserDocumentation[CinePaintColourManagementUserDocumentation] - Stefan's documentation
 * http://www.behrmann.name/index.php?option=com_weblinks&task=view&catid=67&id=137[Colour Management and Colour Correction in CinePaint] - Stefan Klein;  A final year project at the University of Edinburgh http://www.inf.ed.ac.uk/undergraduate/projects/stefanklein/[short html] http://www.behrmann.name/index.php?option=com_weblinks&task=view&catid=67&id=138[appendix]
